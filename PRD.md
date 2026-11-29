@@ -98,6 +98,39 @@ The interviews with students and university personnel revealed the following:
 2. Most students receive little or no response and follow-up after reporting their lost items.
 3. University personnel record details of found items. However, they do not have an established way to identify and contact their owners.
 4. Found items are kept at the BULFS office. Before collecting an item, a person must provide identification and proof of ownership.
+   
+### 3.4 Student User Stories
+
+1. **Account Registration:** As a student, I want to create an account so that I can access the Lost & Found platform.
+
+2. **Login:** As a student, I want to log in securely so that I can access my account.
+
+3. **Report Lost Items:** As a student, I want to report items I have lost by providing their details so that university personnel can help me find them.
+
+4. **Upload Item Images:** As a student, I want to upload an image of my missing item so that it can be more easily identified.
+
+5. **Track Reports:** As a student, I want to check the status of my report so that I know if there are any updates.
+
+6. **Receive Notifications:** As a student, I want to receive notifications about my report so that I stay informed about any progress.
+
+7. **Claim Recovered Items:** As a student, I want to claim an item that may belong to me so that I can begin the process of recovering it.
+
+### 3.41 University Personnel User Stories
+
+1. **Register Found Items:** As a university staff member, I want to record details of found items so that they can be properly documented.
+
+2. **Manage Item Records:** As a university staff member, I want to view and update item records so that information remains accurate.
+
+3. **Review Lost Item Reports:** As a university staff member, I want to view submitted lost-item reports so that I can assist students.
+
+4. **Identify Possible Matches:** As a university staff member, I want to compare lost-item reports with found-item records so that I can identify possible owners.
+
+5. **Receive Notifications:** As a university staff member, I want to receive notifications about new reports and claims so that I can respond promptly.
+
+6. **Verify Ownership:** As a university staff member, I want to confirm a person's identity and proof of ownership so that recovered items are given to their rightful owners.
+
+7. **Update Report Status:** As a university staff member, I want to update the status of reports so that students can stay informed about their requests.
+
 
 # 4. Product Scope
 
