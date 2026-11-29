@@ -99,6 +99,22 @@ The interviews with students and university personnel revealed the following:
 3. University personnel record details of found items. However, they do not have an established way to identify and contact their owners.
 4. Found items are kept at the BULFS office. Before collecting an item, a person must provide identification and proof of ownership.
 
+### 3.5 Student User Stories
+
+1. **Account Registration:** As a student, I want to create an account so that I can access the Lost & Found platform.
+
+2. **Login:** As a student, I want to log in securely so that I can access my account.
+
+3. **Report Lost Items:** As a student, I want to report items I have lost by providing their details so that university personnel can help me find them.
+
+4. **Upload Item Images:** As a student, I want to upload an image of my missing item so that it can be more easily identified.
+
+5. **Track Reports:** As a student, I want to check the status of my report so that I know if there are any updates.
+
+6. **Receive Notifications:** As a student, I want to receive notifications about my report so that I stay informed about any progress.
+
+7. **Claim Recovered Items:** As a student, I want to claim an item that may belong to me so that I can begin the process of recovering it.
+
 # 4. Product Scope
 
 ### 4.1 In-Scope Features
